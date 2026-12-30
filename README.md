@@ -6,7 +6,7 @@ En este perfil reúno proyectos de distintas áreas, para que sirvan como reposi
 
 | Proyecto | De qué trata | Herramientas | Estado |
 | --- | --- | --- | --- |
-| Agropecuaria | Sistema de escritorio que hice en mis pasantías (2025), para gestionar empleados, horas trabajadas y sueldos | C#, Windows Forms, SQL Server | En preparación |
+| [Agropecuaria](https://github.com/GuerraThiago/Agropecuaria) | Sistema de escritorio que hice en mis pasantías (2025), para gestionar empleados, horas trabajadas y sueldos | C#, Windows Forms, SQL Server | Primera versión |
 
 ## Herramientas
 
