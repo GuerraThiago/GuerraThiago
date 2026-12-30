@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hola, soy Thiago 👋
 
-<!--
-**GuerraThiago/GuerraThiago** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+En este perfil reúno proyectos de distintas áreas, para que sirvan como repositorio de lo que voy diseñando y mejorando.
 
-Here are some ideas to get you started:
+## Proyectos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Proyecto | De qué trata | Herramientas | Estado |
+| --- | --- | --- | --- |
+| [Agropecuaria](https://github.com/GuerraThiago/Agropecuaria) | Sistema de escritorio que hice en mis pasantías (2025), para gestionar empleados, horas trabajadas y sueldos | C#, Windows Forms, SQL Server | Primera versión |
+
+## Herramientas
+
+- **Aplicaciones de escritorio:** C# y Windows Forms (.NET Framework)
+- **Bases de datos:** SQL Server
+- **Automatización:** Python
